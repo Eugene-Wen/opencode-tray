@@ -25,14 +25,9 @@ opencode-tray/
 
 ## 安装
 
-### 方式一：npm 包
+### 方式一：npm 包（暂未发布）
 
-```jsonc
-// ~/.config/opencode/opencode.jsonc
-{
-  "plugin": ["opencode-tray"]
-}
-```
+尚未发布到 npm，`"plugin": ["opencode-tray"]` 暂时不可用。请使用方式二。
 
 ### 方式二：本地文件（推荐，最简单）
 
