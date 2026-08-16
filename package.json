@@ -1,0 +1,25 @@
+{
+  "name": "opencode-tray",
+  "version": "1.0.0",
+  "description": "System tray companion for the opencode desktop app on Windows: minimize/hide to tray, tray icon menu, and exit control.",
+  "type": "module",
+  "main": "./plugin/index.ts",
+  "exports": {
+    ".": "./plugin/index.ts"
+  },
+  "files": [
+    "plugin"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "tray",
+    "system-tray",
+    "windows",
+    "desktop"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.18.18"
+  }
+}
